@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A dark film frame with sprocket holes and a white play button -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#141217"
+        android:pathData="M33,34 h42 a4,4 0 0 1 4,4 v32 a4,4 0 0 1 -4,4 h-42 a4,4 0 0 1 -4,-4 v-32 a4,4 0 0 1 4,-4z" />
+    <path
+        android:fillColor="#FFD166"
+        android:pathData="M34,37h3v4h-3z M42,37h3v4h-3z M50,37h3v4h-3z M58,37h3v4h-3z M66,37h3v4h-3z M74,37h3v4h-3z M34,67h3v4h-3z M42,67h3v4h-3z M50,67h3v4h-3z M58,67h3v4h-3z M66,67h3v4h-3z M74,67h3v4h-3z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,46 L63,54 L48,62z" />
+</vector>
